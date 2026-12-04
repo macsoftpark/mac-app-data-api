@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mac-app-data-api.onrender.com/sitemap.xml
